@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Ramadan Salah - CV</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        @page {
+            size: A4;
+            margin: 0.5in;
+        }
+        
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            line-height: 1.5;
+            color: #2d3748;
+            background: white;
+            font-size: 11pt;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        
+        .cv-container {
+            max-width: 8.27in;
+            margin: 0 auto;
+            background: white;
+            padding: 0.75in;
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 2pt solid #3182ce;
+            padding-bottom: 20pt;
+            margin-bottom: 25pt;
+        }
+        
+        .name {
+            font-size: 26pt;
+            font-weight: 700;
+            color: #1a365d;
+            margin-bottom: 8pt;
+            letter-spacing: -0.25pt;
+        }
+        
+        .title {
+            font-size: 14pt;
+            color: #3182ce;
+            font-weight: 500;
+            margin-bottom: 12pt;
+        }
+        
+        .contact-info {
+            font-size: 10pt;
+            color: #4a5568;
+            line-height: 1.3;
+        }
+        
+        .section {
+            margin-bottom: 22pt;
+            page-break-inside: avoid;
+        }
+        
+        .section-title {
+            font-size: 13pt;
+            font-weight: 600;
+            color: #1a365d;
+            text-transform: uppercase;
+            letter-spacing: 0.5pt;
+            border-bottom: 1pt solid #cbd5e0;
+            padding-bottom: 4pt;
+            margin-bottom: 14pt;
+        }
+        
+        .profile-text {
+            text-align: justify;
+            line-height: 1.6;
+            color: #4a5568;
+            font-size: 10.5pt;
+        }
+        
+        .education-item {
+            margin-bottom: 16pt;
+            padding-left: 12pt;
+            border-left: 3pt solid #e2e8f0;
+            padding-bottom: 12pt;
+        }
+        
+        .degree {
+            font-weight: 600;
+            color: #1a365d;
+            font-size: 11.5pt;
+            margin-bottom: 4pt;
+        }
+        
+        .school {
+            color: #3182ce;
+            font-weight: 500;
+            font-size: 10.5pt;
+            margin-bottom: 6pt;
+        }
+        
+        .education-details {
+            font-size: 10pt;
+            color: #4a5568;
+            line-height: 1.4;
+        }
+        
+        .gpa {
+            color: #38a169;
+            font-weight: 600;
+        }
+        
+        .achievement {
+            margin-bottom: 16pt;
+            padding: 14pt;
+            background: #f7fafc;
+            border-radius: 6pt;
+            border-left: 4pt solid #3182ce;
+            page-break-inside: avoid;
+        }
+        
+        .achievement-title {
+            font-weight: 700;
+            color: #1a365d;
+            font-size: 11pt;
+            margin-bottom: 4pt;
+        }
+        
+        .achievement-place {
+            display: inline-block;
+            background: #3182ce;
+            color: white;
+            padding: 2pt 8pt;
+            border-radius: 12pt;
+            font-size: 8pt;
+            font-weight: 600;
+            margin-bottom: 6pt;
+        }
+        
+        .achievement-subtitle {
+            color: #718096;
+            font-size: 9.5pt;
+            margin-bottom: 8pt;
+            font-style: italic;
+        }
+        
+        .achievement-description {
+            color: #4a5568;
+            font-size: 10pt;
+            line-height: 1.5;
+        }
+        
+        .project {
+            margin-bottom: 14pt;
+            padding: 12pt;
+            border: 1pt solid #e2e8f0;
+            border-radius: 4pt;
+            background: #ffffff;
+        }
+        
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6pt;
+        }
+        
+        .project-name {
+            font-weight: 600;
+            color: #1a365d;
+            font-size: 11pt;
+        }
+        
+        .project-tech {
+            color: #3182ce;
+            font-size: 9pt;
+            font-weight: 500;
+            background: #ebf8ff;
+            padding: 2pt 6pt;
+            border-radius: 4pt;
+        }
+        
+        .project-description {
+            color: #4a5568;
+            font-size: 10pt;
+            line-height: 1.5;
+        }
+        
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20pt;
+        }
+        
+        .skill-category {
+            background: #f7fafc;
+            padding: 14pt;
+            border-radius: 6pt;
+            border: 1pt solid #e2e8f0;
+        }
+        
+        .skill-category-title {
+            font-weight: 600;
+            color: #1a365d;
+            margin-bottom: 8pt;
+            font-size: 10.5pt;
+            text-transform: uppercase;
+            letter-spacing: 0.5pt;
+        }
+        
+        .skill-list {
+            color: #4a5568;
+            line-height: 1.6;
+            font-size: 10pt;
+        }
+        
+        .highlight {
+            background: #bee3f8;
+            padding: 1pt 3pt;
+            border-radius: 2pt;
+            font-weight: 500;
+        }
+        
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20pt;
+        }
+        
+        @media print {
+            body {
+                background: white !important;
+                -webkit-print-color-adjust: exact;
+            }
+            
+            .cv-container {
+                padding: 0;
+                box-shadow: none;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+            
+            .achievement, .project {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="name">Ahmed Ramadan Salah</h1>
+            <p class="title">Software Developer & STEM Research Specialist</p>
+            <div class="contact-info">
+                Cairo, Egypt • aedr33635@gmail.com • +20 1501910901<br>
+                GitHub: github.com/ahmed-end • LinkedIn: linkedin.com/in/ahmedramadan
+            </div>
+        </header>
+
+        <!-- Profile Section -->
+        <section class="section">
+            <h2 class="section-title">Professional Profile</h2>
+            <p class="profile-text">
+                Passionate and results-driven final-year high school student with exceptional achievements in scientific research and computer science. Proven track record of excellence in international STEM competitions, demonstrating advanced research capabilities, problem-solving skills, and technical expertise. Seeking to leverage experience in challenging university programs that foster continued growth in software development and scientific research.
+            </p>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="education-item">
+                <div class="degree">High School Diploma (Expected Graduation: 2025)</div>
+                <div class="school">Ismailia STEM High School, Cairo, Egypt</div>
+                <div class="education-details">
+                    <strong>Relevant Coursework:</strong> Advanced Mathematics, Physics, Computer Science, Programming<br>
+                    <strong>GPA:</strong> <span class="gpa">3.8/4.0</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competitions & Achievements -->
+        <section class="section">
+            <h2 class="section-title">Competitions & Awards</h2>
+            
+            <div class="achievement">
+                <div class="achievement-title">
+                    International Science and Engineering Fair (ISEF) Finalist
+                    <span class="achievement-place">NATIONAL FINALIST</span>
+                </div>
+                <div class="achievement-subtitle">National Stage - World's Largest Pre-College STEM Competition</div>
+                <div class="achievement-description">
+                    Selected to compete at the national level with a deep learning model-powered application that detects traffic light colors for color-blind individuals, demonstrating innovation in accessibility technology.
+                </div>
+            </div>
+
+            <div class="achievement">
+                <div class="achievement-title">
+                    IEEE Azhar Student Competition
+                    <span class="achievement-place">1ST PLACE</span>
+                </div>
+                <div class="achievement-subtitle">Computer Science Track</div>
+                <div class="achievement-description">
+                    Awarded top rank among all participants in the competitive CS track with a comprehensive USB protection system, showcasing cybersecurity expertise and system-level programming skills.
+                </div>
+            </div>
+
+            <div class="achievement">
+                <div class="achievement-title">
+                    Undergrad Research Fund (UGrF) Competition
+                    <span class="achievement-place">TOP 20 & EUI AWARD</span>
+                </div>
+                <div class="achievement-subtitle">Shortlisted from 800+ applications across 20 countries</div>
+                <div class="achievement-description">
+                    Awarded 3rd Place by the Egyptian University of Informatics (EUI) for exceptional research proposal and presentation, demonstrating international-level research capabilities.
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Projects -->
+        <section class="section">
+            <h2 class="section-title">Technical Projects</h2>
+            
+            <div class="project">
+                <div class="project-header">
+                    <div class="project-name">ClRd - Color Recognition for Accessibility</div>
+                    <div class="project-tech">Python • Deep Learning • Data Analysis</div>
+                </div>
+                <div class="project-description">
+                    Developed an intelligent application utilizing classification deep learning models to assist color-blind individuals in traffic light recognition. Achieved <span class="highlight">96% average accuracy</span> through advanced computer vision techniques and comprehensive dataset training.
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-header">
+                    <div class="project-name">USB Protection System</div>
+                    <div class="project-tech">C# • Python • Cybersecurity</div>
+                </div>
+                <div class="project-description">
+                    Created a comprehensive security solution for USB-based threats, implementing real-time monitoring and protection mechanisms. Features advanced malware detection algorithms and user-friendly interface for system administrators.
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section">
+            <h2 class="section-title">Core Competencies</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <div class="skill-category-title">Technical Skills</div>
+                    <div class="skill-list">
+                        <strong>Programming Languages:</strong> Python, Java, C++, C#<br>
+                        <strong>Data Science:</strong> Pandas, NumPy, Data Analysis<br>
+                        <strong>Machine Learning:</strong> Deep Learning Models, Classification<br>
+                        <strong>Tools & Technologies:</strong> Git, Version Control
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-category-title">Research & Soft Skills</div>
+                    <div class="skill-list">
+                        <strong>Research Expertise:</strong> Scientific Writing, Experimental Design<br>
+                        <strong>Data Visualization:</strong> Literature Review, Technical Documentation<br>
+                        <strong>Languages:</strong> Arabic (Native), English (Fluent)<br>
+                        <strong>Leadership:</strong> Project Management, Team Collaboration
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
